@@ -7,11 +7,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794830894,
-        "narHash": "sha256-J/jCiHTbGYU+QVZLuRyBga00f8lrUkFEslp65y69hjE=",
+        "lastModified": 1796186472,
+        "narHash": "sha256-WynvgEqu8yfGotCMVcl7sJSlX3iFtjAPF0ZjBNEio8k=",
         "owner": "an-anime-team",
         "repo": "anime-games-launcher",
-        "rev": "bf7fed787f07eb47eeec5809481bc316208b40b4",
+        "rev": "43db17c5d06f0d647259f49bae29169f14e26693",
         "type": "github"
       },
       "original": {
@@ -99,11 +99,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793576659,
-        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -194,11 +194,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795886068,
-        "narHash": "sha256-4IltIfK/Ce0t0nVbrkQLBkAYcT342uU3vKbwTGF8yR4=",
+        "lastModified": 1796114239,
+        "narHash": "sha256-pe1pmLJQyt+KaqCeCTCP3tJFJ5PSjtJoUy+z3IALH6A=",
         "owner": "Mic92",
         "repo": "niks3",
-        "rev": "96b0c6d5eed778ed710bd1920d041c1f133e36bc",
+        "rev": "2bbb03e34deea773cf15f1ea3164e23d0c874a8a",
         "type": "github"
       },
       "original": {
@@ -248,11 +248,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796084370,
+        "lastModified": 1796139414,
         "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "3261bcda4f67879414bc02ca76eba97542de47eb",
+        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
         "type": "github"
       },
       "original": {
@@ -292,11 +292,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796009367,
-        "narHash": "sha256-gxzydX7Fzv05DYABur5VB/qZtNrj6lEris2qdD2IuaE=",
+        "lastModified": 1796121032,
+        "narHash": "sha256-ktTR7WJl5cgkvMsqlU7QSa49E9jg8R6MwjbjVrbWNc4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "8ffbc60b79e394393670d18a3c9a6b3d72aac6eb",
+        "rev": "3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b",
         "type": "github"
       },
       "original": {
