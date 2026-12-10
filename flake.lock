@@ -7,11 +7,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796430184,
-        "narHash": "sha256-/Nja2GJda2cdKW+17HmeWpsXIiShtjQ7G/SglphfOqY=",
+        "lastModified": 1796573595,
+        "narHash": "sha256-2rvPR5rkNuuOKjmAE+TvJ/kMkP0iSd1Jd8mhaGCY9u4=",
         "owner": "an-anime-team",
         "repo": "anime-games-launcher",
-        "rev": "9c681132a4ba40d28cc07f9af1c882ecf941b20f",
+        "rev": "99d9481cd64e7472a68bf8cea6748db7ddc4d1e2",
         "type": "github"
       },
       "original": {
@@ -38,11 +38,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796505179,
-        "narHash": "sha256-kYWwAI3cXqaExtWsP8Enso9i5Gm+BsUSKfUxjso2YVM=",
+        "lastModified": 1796620645,
+        "narHash": "sha256-HbsX3K6bksTBkdBLQc0PEhH1O9N/HcVLPkZkqwhU6sU=",
         "owner": "denful",
         "repo": "den",
-        "rev": "59e362e90b18d1d02540e3f6574186d7322cc2c7",
+        "rev": "f469c1faca3a06b9dcd07b3b48985fc556b12fde",
         "type": "github"
       },
       "original": {
@@ -248,11 +248,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796517959,
+        "lastModified": 1796585350,
         "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "e6e67efde83f7c22c1db0ad93c6db76afd68dd41",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       },
       "original": {
