@@ -7,11 +7,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796573595,
-        "narHash": "sha256-2rvPR5rkNuuOKjmAE+TvJ/kMkP0iSd1Jd8mhaGCY9u4=",
+        "lastModified": 1796670145,
+        "narHash": "sha256-9mo+Y1vnU6kxBp8+5A6F95+LnJzrcXZddmXoj0KDa5k=",
         "owner": "an-anime-team",
         "repo": "anime-games-launcher",
-        "rev": "99d9481cd64e7472a68bf8cea6748db7ddc4d1e2",
+        "rev": "cd0367db7fb5edbc873a877a34829b503b5d024e",
         "type": "github"
       },
       "original": {
@@ -38,11 +38,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796620645,
-        "narHash": "sha256-HbsX3K6bksTBkdBLQc0PEhH1O9N/HcVLPkZkqwhU6sU=",
+        "lastModified": 1796665984,
+        "narHash": "sha256-w+GEQ7/XU0YngEkeLc1zXviS9rXUcktfaH8Oli0KxLQ=",
         "owner": "denful",
         "repo": "den",
-        "rev": "f469c1faca3a06b9dcd07b3b48985fc556b12fde",
+        "rev": "99d9c70be584bb6cbd9a7dddaab04a1ee18f4525",
         "type": "github"
       },
       "original": {
