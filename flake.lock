@@ -38,11 +38,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1797146958,
-        "narHash": "sha256-tvoUYmgjYCYR6bKhB+NyFQtdA1V8WrBydEu8vdJPVNI=",
+        "lastModified": 1797234439,
+        "narHash": "sha256-908lXcHdtSnKLqG0ypQsZZueqqDmm7ww7WW3ROQWKWg=",
         "owner": "denful",
         "repo": "den",
-        "rev": "42af50341dd5cc56d010e241a6b5880ebb4e6c79",
+        "rev": "6e13413d580cc563f0fcede1fa3784a3fb6bced9",
         "type": "github"
       },
       "original": {
@@ -337,11 +337,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1785762349,
-        "narHash": "sha256-jZhZkzAwc7f3exzcTDJWP2WCAchCv0iNC3UF/QsahdQ=",
+        "lastModified": 1797184887,
+        "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
         "owner": "nix-community",
         "repo": "plasma-manager",
-        "rev": "a19a2a029fa180911bd89c554dca1616e10f4c1d",
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
         "type": "github"
       },
       "original": {
